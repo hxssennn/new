@@ -16,7 +16,7 @@ body {
 .card {
   width: 350px;
   height: 730px;
-  background-color: #E8F0ED;
+  background-color: #E1EDE6;
   padding: 0;
   border-radius: 0;
   overflow: hidden;
@@ -85,4 +85,5 @@ body {
 .button:hover {
   background-color: #5C9870;
   color: white;
+
 }
